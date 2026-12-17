@@ -1,0 +1,7 @@
+# Keep data files byte-for-byte. The email template uses CRLF line endings, and
+# letting git convert them would make every draft look changed on the next run.
+*.csv -text
+*.txt -text
+
+# Windows batch files need CRLF line endings to run reliably.
+*.bat text eol=crlf

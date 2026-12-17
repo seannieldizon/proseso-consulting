@@ -1,0 +1,16 @@
+lead_id,company_name,contact_name,email,source,created_on,paid_up_pct,capital_check
+L-K1001,Bayani Coffee Roasters Inc.,Carlo Reyes,carlo@bayanicoffee.ph,Partner referral,2026-12-01,25.0,ok
+L-K1002,Luntian Solar OPC,Andrea Villanueva,andrea.villanueva@luntiansolar.com,Partner referral,2026-12-02,100.0,ok
+L-K1003,Tala Digital Studio Corp.,Miguel Tan,miguel@taladigital.ph,Partner referral,2026-12-02,25.0,ok
+L-K1004,Habi Home Goods Inc.,Liza Mendoza,liza.mendoza@habihome.ph,Partner referral,2026-12-03,25.0,ok
+L-K1007,Bukid Agri Supply Inc.,Danilo Cruz,,Partner referral,2026-12-03,25.0,ok
+L-K1013,Ilaw Lighting Corp.,Grace Bautista,grace@ilawlighting.ph,Partner referral,2026-12-03,25.0,ok
+L-K1005,Sinag Logistics Corp.,Paolo Garcia,paolo.garcia@sinaglogistics.com,Partner referral,2026-12-04,25.0,ok
+L-K1009,Dela Cruz Ventures Inc.,Jerome Dela Cruz,jerome@delacruzventures.ph,Partner referral,2026-12-04,100.0,ok
+L-K1006,Dagat Seafood Trading OPC,Rosa Aquino,rosa@dagatseafood.ph,Partner referral,2026-12-05,50.0,ok
+L-K1011,Alon Surf School OPC,Kai Navarro,kai@alonsurf.ph,Partner referral,2026-12-05,100.0,ok
+L-K1012,Peñafrancia D'Silva Trading OPC,Nina D'Silva,nina@penafranciatrading.ph,Partner referral,2026-12-06,33.3,ok
+L-K1014,Ulap Cloud Services Inc.,Juan Santiago,juan@gmail,Partner referral,2026-12-06,25.0,ok
+L-K1015,Kahoy Furniture Inc.,Ramon Flores,ramon@kahoyfurniture.ph,Partner referral,2026-12-07,160.0,paid-up exceeds subscribed
+L-K1016,Bituin Events Corp.,Celia Ramos,celia@bituinevents.ph,Partner referral,2026-12-07,25.0,subscribed exceeds authorized
+L-K1017,Gubat Eco Tours OPC,Lito Pascual,lito@gubatecotours.ph,Partner referral,2026-12-07,,missing capital amount

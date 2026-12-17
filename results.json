@@ -1,0 +1,544 @@
+{
+  "processedAt": "2026-12-17T06:36:04.027Z",
+  "cutoffDate": "2026-12-01",
+  "summary": {
+    "registrationsExamined": 18,
+    "passedDateFilter": 17,
+    "newLeads": 15,
+    "duplicatesSkipped": 2,
+    "excludedRegistrations": 3,
+    "excludedByReason": {
+      "beforeCutoff": 1,
+      "invalidDate": 0,
+      "existingLead": 1,
+      "duplicateRegistration": 1
+    },
+    "emailDrafts": 14,
+    "emailsWithheld": 1,
+    "capitalIssues": 3,
+    "totalPaidUpCapital": 3102083.33,
+    "unparseablePaidUp": 1
+  },
+  "leads": [
+    {
+      "leadId": "L-K1001",
+      "clientId": "K-1001",
+      "companyName": "Bayani Coffee Roasters Inc.",
+      "contactName": "Carlo Reyes",
+      "email": "carlo@bayanicoffee.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-01",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 62,500.00",
+          "pesos": 62500
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1001.txt",
+        "content": "Subject: Congratulations on registering Bayani Coffee Roasters Inc.\r\n\r\nHi Carlo,\r\n\r\nCongratulations on registering Bayani Coffee Roasters Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1002",
+      "clientId": "K-1002",
+      "companyName": "Luntian Solar OPC",
+      "contactName": "Andrea Villanueva",
+      "email": "andrea.villanueva@luntiansolar.com",
+      "source": "Partner referral",
+      "createdOn": "2026-12-02",
+      "capital": {
+        "authorized": {
+          "raw": "1000000",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "1000000",
+          "pesos": 1000000
+        },
+        "paidUp": {
+          "raw": "1000000",
+          "pesos": 1000000
+        },
+        "paidUpPct": "100.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1002.txt",
+        "content": "Subject: Congratulations on registering Luntian Solar OPC\r\n\r\nHi Andrea,\r\n\r\nCongratulations on registering Luntian Solar OPC! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1003",
+      "clientId": "K-1003",
+      "companyName": "Tala Digital Studio Corp.",
+      "contactName": "Miguel Tan",
+      "email": "miguel@taladigital.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-02",
+      "capital": {
+        "authorized": {
+          "raw": "₱500,000",
+          "pesos": 500000
+        },
+        "subscribed": {
+          "raw": "₱125,000",
+          "pesos": 125000
+        },
+        "paidUp": {
+          "raw": "₱31,250",
+          "pesos": 31250
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1003.txt",
+        "content": "Subject: Congratulations on registering Tala Digital Studio Corp.\r\n\r\nHi Miguel,\r\n\r\nCongratulations on registering Tala Digital Studio Corp.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1004",
+      "clientId": "K-1004",
+      "companyName": "Habi Home Goods Inc.",
+      "contactName": "Liza Mendoza",
+      "email": "liza.mendoza@habihome.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-03",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 2,000,000.00",
+          "pesos": 2000000
+        },
+        "subscribed": {
+          "raw": "PHP 500,000.00",
+          "pesos": 500000
+        },
+        "paidUp": {
+          "raw": "PHP 125,000.00",
+          "pesos": 125000
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1004.txt",
+        "content": "Subject: Congratulations on registering Habi Home Goods Inc.\r\n\r\nHi Liza,\r\n\r\nCongratulations on registering Habi Home Goods Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1007",
+      "clientId": "K-1007",
+      "companyName": "Bukid Agri Supply Inc.",
+      "contactName": "Danilo Cruz",
+      "email": "",
+      "source": "Partner referral",
+      "createdOn": "2026-12-03",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 62,500.00",
+          "pesos": 62500
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "needs_address",
+        "file": "outbox/welcome-L-K1007.txt",
+        "content": "Subject: Congratulations on registering Bukid Agri Supply Inc.\r\n\r\nHi Danilo,\r\n\r\nCongratulations on registering Bukid Agri Supply Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": [
+        "No email address supplied"
+      ]
+    },
+    {
+      "leadId": "L-K1013",
+      "clientId": "K-1013",
+      "companyName": "Ilaw Lighting Corp.",
+      "contactName": "Grace Bautista",
+      "email": "grace@ilawlighting.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-03",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 62,500.00",
+          "pesos": 62500
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1013.txt",
+        "content": "Subject: Congratulations on registering Ilaw Lighting Corp.\r\n\r\nHi Grace,\r\n\r\nCongratulations on registering Ilaw Lighting Corp.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": [
+        "Date \"03/12/2026\" read as 2026-12-03; it could also mean 2026-03-12"
+      ]
+    },
+    {
+      "leadId": "L-K1005",
+      "clientId": "K-1005",
+      "companyName": "Sinag Logistics Corp.",
+      "contactName": "Paolo Garcia",
+      "email": "paolo.garcia@sinaglogistics.com",
+      "source": "Partner referral",
+      "createdOn": "2026-12-04",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 5,000,000.00",
+          "pesos": 5000000
+        },
+        "subscribed": {
+          "raw": "PHP 1,250,000.00",
+          "pesos": 1250000
+        },
+        "paidUp": {
+          "raw": "PHP 312,500.00",
+          "pesos": 312500
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1005.txt",
+        "content": "Subject: Congratulations on registering Sinag Logistics Corp.\r\n\r\nHi Paolo,\r\n\r\nCongratulations on registering Sinag Logistics Corp.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1009",
+      "clientId": "K-1009",
+      "companyName": "Dela Cruz Ventures Inc.",
+      "contactName": "Jerome Dela Cruz",
+      "email": "jerome@delacruzventures.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-04",
+      "capital": {
+        "authorized": {
+          "raw": "1,000,000",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "250,000",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "250,000",
+          "pesos": 250000
+        },
+        "paidUpPct": "100.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1009.txt",
+        "content": "Subject: Congratulations on registering Dela Cruz Ventures Inc.\r\n\r\nHi Jerome,\r\n\r\nCongratulations on registering Dela Cruz Ventures Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1006",
+      "clientId": "K-1006",
+      "companyName": "Dagat Seafood Trading OPC",
+      "contactName": "Rosa Aquino",
+      "email": "rosa@dagatseafood.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-05",
+      "capital": {
+        "authorized": {
+          "raw": "300000",
+          "pesos": 300000
+        },
+        "subscribed": {
+          "raw": "300000",
+          "pesos": 300000
+        },
+        "paidUp": {
+          "raw": "150000",
+          "pesos": 150000
+        },
+        "paidUpPct": "50.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1006.txt",
+        "content": "Subject: Congratulations on registering Dagat Seafood Trading OPC\r\n\r\nHi Rosa,\r\n\r\nCongratulations on registering Dagat Seafood Trading OPC! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1011",
+      "clientId": "K-1011",
+      "companyName": "Alon Surf School OPC",
+      "contactName": "Kai Navarro",
+      "email": "kai@alonsurf.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-05",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 500,000.00",
+          "pesos": 500000
+        },
+        "subscribed": {
+          "raw": "PHP 125,000.00",
+          "pesos": 125000
+        },
+        "paidUp": {
+          "raw": "PHP 125,000.00",
+          "pesos": 125000
+        },
+        "paidUpPct": "100.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "withheld",
+        "file": null,
+        "content": null
+      },
+      "reviewNotes": [
+        "Founder opted out of email, or gave no clear permission"
+      ]
+    },
+    {
+      "leadId": "L-K1012",
+      "clientId": "K-1012",
+      "companyName": "Peñafrancia D'Silva Trading OPC",
+      "contactName": "Nina D'Silva",
+      "email": "nina@penafranciatrading.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-06",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 83,333.33",
+          "pesos": 83333.33
+        },
+        "paidUpPct": "33.3",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1012.txt",
+        "content": "Subject: Congratulations on registering Peñafrancia D'Silva Trading OPC\r\n\r\nHi Nina,\r\n\r\nCongratulations on registering Peñafrancia D'Silva Trading OPC! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1014",
+      "clientId": "K-1014",
+      "companyName": "Ulap Cloud Services Inc.",
+      "contactName": "Juan Santiago",
+      "email": "juan@gmail",
+      "source": "Partner referral",
+      "createdOn": "2026-12-06",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 62,500.00",
+          "pesos": 62500
+        },
+        "paidUpPct": "25.0",
+        "isValid": true,
+        "issues": []
+      },
+      "emailDraft": {
+        "status": "needs_address",
+        "file": "outbox/welcome-L-K1014.txt",
+        "content": "Subject: Congratulations on registering Ulap Cloud Services Inc.\r\n\r\nHi Juan,\r\n\r\nCongratulations on registering Ulap Cloud Services Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": [
+        "Email address looks incomplete"
+      ]
+    },
+    {
+      "leadId": "L-K1015",
+      "clientId": "K-1015",
+      "companyName": "Kahoy Furniture Inc.",
+      "contactName": "Ramon Flores",
+      "email": "ramon@kahoyfurniture.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-07",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 250,000.00",
+          "pesos": 250000
+        },
+        "paidUp": {
+          "raw": "PHP 400,000.00",
+          "pesos": 400000
+        },
+        "paidUpPct": "160.0",
+        "isValid": false,
+        "issues": [
+          "paid-up exceeds subscribed"
+        ]
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1015.txt",
+        "content": "Subject: Congratulations on registering Kahoy Furniture Inc.\r\n\r\nHi Ramon,\r\n\r\nCongratulations on registering Kahoy Furniture Inc.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1016",
+      "clientId": "K-1016",
+      "companyName": "Bituin Events Corp.",
+      "contactName": "Celia Ramos",
+      "email": "celia@bituinevents.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-07",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 1,000,000.00",
+          "pesos": 1000000
+        },
+        "subscribed": {
+          "raw": "PHP 1,500,000.00",
+          "pesos": 1500000
+        },
+        "paidUp": {
+          "raw": "PHP 375,000.00",
+          "pesos": 375000
+        },
+        "paidUpPct": "25.0",
+        "isValid": false,
+        "issues": [
+          "subscribed exceeds authorized"
+        ]
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1016.txt",
+        "content": "Subject: Congratulations on registering Bituin Events Corp.\r\n\r\nHi Celia,\r\n\r\nCongratulations on registering Bituin Events Corp.! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    },
+    {
+      "leadId": "L-K1017",
+      "clientId": "K-1017",
+      "companyName": "Gubat Eco Tours OPC",
+      "contactName": "Lito Pascual",
+      "email": "lito@gubatecotours.ph",
+      "source": "Partner referral",
+      "createdOn": "2026-12-07",
+      "capital": {
+        "authorized": {
+          "raw": "PHP 500,000.00",
+          "pesos": 500000
+        },
+        "subscribed": {
+          "raw": "PHP 500,000.00",
+          "pesos": 500000
+        },
+        "paidUp": {
+          "raw": "",
+          "pesos": null
+        },
+        "paidUpPct": null,
+        "isValid": false,
+        "issues": [
+          "missing capital amount"
+        ]
+      },
+      "emailDraft": {
+        "status": "drafted",
+        "file": "outbox/welcome-L-K1017.txt",
+        "content": "Subject: Congratulations on registering Gubat Eco Tours OPC\r\n\r\nHi Lito,\r\n\r\nCongratulations on registering Gubat Eco Tours OPC! Now that your company is set up, the next step is keeping its books and tax filings in order from day one.\r\n\r\nProseso Consulting handles bookkeeping, BIR filings and payroll for growing companies in the Philippines. If you would like to see how we can help, reply to this email and we will set up a short call.\r\n\r\nBest regards,\r\nThe Proseso team"
+      },
+      "reviewNotes": []
+    }
+  ],
+  "skipped": [
+    {
+      "clientId": "K-0998",
+      "companyName": "Kalye Eats Corp.",
+      "contactName": "Ben Lim",
+      "registeredOn": "2026-11-28",
+      "reason": "before_cutoff",
+      "detail": "registered 2026-11-28, before the 2026-12-01 cutoff"
+    },
+    {
+      "clientId": "K-1008",
+      "companyName": "Santos Bakery Corp.",
+      "contactName": "Maria Santos",
+      "registeredOn": "2026-12-04",
+      "reason": "existing_lead",
+      "detail": "already in Proseso's leads as L-201"
+    },
+    {
+      "clientId": "K-1010",
+      "companyName": "Dela Cruz Ventures Inc.",
+      "contactName": "Jerome Dela Cruz",
+      "registeredOn": "2026-12-05",
+      "reason": "duplicate_registration",
+      "detail": "same founder as K-1009"
+    }
+  ]
+}

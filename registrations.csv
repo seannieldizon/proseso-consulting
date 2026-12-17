@@ -1,0 +1,19 @@
+client_id,company_name,company_type,founder_name,founder_email,registered_on,email_opt_out,authorized_capital,subscribed_capital,paid_up_capital
+K-1001,Bayani Coffee Roasters Inc.,Corporation,Carlo Reyes,carlo@bayanicoffee.ph,2026-12-01,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 62,500.00"
+K-1002,Luntian Solar OPC,OPC,Andrea Villanueva,andrea.villanueva@luntiansolar.com,2026-12-02,no,1000000,1000000,1000000
+K-1003,Tala Digital Studio Corp.,Corporation,Miguel Tan,miguel@taladigital.ph,2026-12-02,no,"₱500,000","₱125,000","₱31,250"
+K-0998,Kalye Eats Corp.,Corporation,Ben Lim,ben@kalyeeats.ph,2026-11-28,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 62,500.00"
+K-1004,Habi Home Goods Inc.,Corporation,Liza Mendoza,liza.mendoza@habihome.ph,2026-12-03,no,"PHP 2,000,000.00","PHP 500,000.00","PHP 125,000.00"
+K-1007,Bukid Agri Supply Inc.,Corporation,Danilo Cruz,,2026-12-03,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 62,500.00"
+K-1005,Sinag Logistics Corp.,Corporation,Paolo Garcia,paolo.garcia@sinaglogistics.com,2026-12-04,no,"PHP 5,000,000.00","PHP 1,250,000.00","PHP 312,500.00"
+K-1008,Santos Bakery Corp.,Corporation,Maria Santos, Maria.Santos@Gmail.com ,2026-12-04,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 100,000.00"
+K-1009,Dela Cruz Ventures Inc.,Corporation,Jerome Dela Cruz,jerome@delacruzventures.ph,2026-12-04,no,"1,000,000","250,000","250,000"
+K-1006,Dagat Seafood Trading OPC,OPC,Rosa Aquino,rosa@dagatseafood.ph,2026-12-05,no,300000,300000,150000
+K-1011,Alon Surf School OPC,OPC,Kai Navarro,kai@alonsurf.ph,2026-12-05,yes,"PHP 500,000.00","PHP 125,000.00","PHP 125,000.00"
+K-1010,Dela Cruz Ventures Inc.,Corporation,Jerome Dela Cruz,jerome@delacruzventures.ph,2026-12-05,no,"1,000,000","250,000","250,000"
+K-1012,Peñafrancia D'Silva Trading OPC,OPC,Nina D'Silva,nina@penafranciatrading.ph,2026-12-06,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 83,333.33"
+K-1013,Ilaw Lighting Corp.,Corporation,Grace Bautista,grace@ilawlighting.ph,03/12/2026,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 62,500.00"
+K-1014,Ulap Cloud Services Inc.,Corporation,Juan Santiago,juan@gmail,2026-12-06,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 62,500.00"
+K-1015,Kahoy Furniture Inc.,Corporation,Ramon Flores,ramon@kahoyfurniture.ph,2026-12-07,no,"PHP 1,000,000.00","PHP 250,000.00","PHP 400,000.00"
+K-1016,Bituin Events Corp.,Corporation,Celia Ramos,celia@bituinevents.ph,2026-12-07,no,"PHP 1,000,000.00","PHP 1,500,000.00","PHP 375,000.00"
+K-1017,Gubat Eco Tours OPC,OPC,Lito Pascual,lito@gubatecotours.ph,2026-12-07,no,"PHP 500,000.00","PHP 500,000.00",

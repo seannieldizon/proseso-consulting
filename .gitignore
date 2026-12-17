@@ -1,0 +1,9 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+
+# Written by `next dev` on every start
+AGENTS.md
+CLAUDE.md
